@@ -1,0 +1,13 @@
+com\taskmanager\ui\FilterSortPanel.class
+com\taskmanager\ui\TaskItemPanel$1.class
+com\taskmanager\ui\TaskListPanel.class
+com\taskmanager\ui\FilterSortPanel$FilterChangeListener.class
+com\taskmanager\ui\MainFrame.class
+com\taskmanager\database\DatabaseManager.class
+com\taskmanager\ui\MainFrame$1.class
+com\taskmanager\ui\TaskFormDialog.class
+com\taskmanager\ui\TaskFormDialog$1.class
+com\taskmanager\ui\TaskItemPanel.class
+com\taskmanager\database\TaskDAO.class
+com\taskmanager\model\Task.class
+com\taskmanager\App.class
